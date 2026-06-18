@@ -60,10 +60,3 @@ python experiment2_scscn_runoff/sensitivity_analysis.py
 python experiment3_reservoir_optimization/reservoir_optimize.py
 python experiment4_flood_inundation/flood_inundation.py
 ```
-
-Before pushing, inspect the working tree and confirm no API key or `.env` file is staged:
-
-```bash
-git status --short
-grep -R "appid\|OPENWEATHER\|api_key\|your_api_key" .
-```
