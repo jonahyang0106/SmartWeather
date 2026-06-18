@@ -1,0 +1,2 @@
+# Timestamped red rainfall alerts will be appended below.
+2026-06-18T07:14:24+00:00 | Demo Heavy City | Red | 28.00 mm/h

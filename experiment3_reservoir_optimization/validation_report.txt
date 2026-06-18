@@ -1,0 +1,19 @@
+Reservoir Optimization Validation Report
+========================================
+Unit conversion: 1 day = 86400 seconds
+Release bounds ok: True and True
+Storage bounds ok: True and True
+Mass balance ok: True
+Ecological deficit under hard constraint: 0.000000 m3/s-days
+Total teaching revenue score: 9.147037
+Final storage: 100000.00 m3
+
+Daily mass-balance errors (m3):
+ day  balance_error_m3
+   1               0.0
+   2               0.0
+   3               0.0
+   4               0.0
+   5               0.0
+   6               0.0
+   7               0.0

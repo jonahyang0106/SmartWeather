@@ -1,0 +1,30 @@
+{
+  "normal": {
+    "name": "Demo Normal City",
+    "weather": [{"description": "light clouds"}],
+    "main": {"temp": 24.5, "humidity": 55},
+    "rain": {"1h": 2.0},
+    "dt": 1766052000
+  },
+  "moderate": {
+    "name": "Demo Moderate City",
+    "weather": [{"description": "steady rain"}],
+    "main": {"temp": 22.0, "humidity": 78},
+    "rain": {"1h": 14.0},
+    "dt": 1766052000
+  },
+  "heavy": {
+    "name": "Demo Heavy City",
+    "weather": [{"description": "heavy rain"}],
+    "main": {"temp": 21.0, "humidity": 92},
+    "rain": {"1h": 28.0},
+    "dt": 1766052000
+  },
+  "three_hour": {
+    "name": "Demo Three Hour City",
+    "weather": [{"description": "rain over three hours"}],
+    "main": {"temp": 20.0, "humidity": 88},
+    "rain": {"3h": 36.0},
+    "dt": 1766052000
+  }
+}
